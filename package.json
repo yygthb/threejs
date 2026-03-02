@@ -15,9 +15,9 @@
   "author": "Youri Yastrebov",
   "license": "ISC",
   "dependencies": {
-    "body-parser": "^1.19.0",
+    "body-parser": "^1.20.4",
     "ejs": "^3.1.2",
-    "express": "^4.17.1",
+    "express": "^4.22.1",
     "nodemon": "^2.0.3",
     "static-asset": "^0.6.0",
     "three": "^0.115.0"
